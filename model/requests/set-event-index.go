@@ -24,7 +24,7 @@ var SetEventIndexRequest = Request{
 
 	Tests: []RequestTest{
 		{
-			Name: "set-event-index-request",
+			Name: "set-event-index",
 			Args: []Arg{
 				{
 					Name:  "controller",

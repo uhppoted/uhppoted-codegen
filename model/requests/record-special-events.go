@@ -19,7 +19,7 @@ var RecordSpecialEventsRequest = Request{
 
 	Tests: []RequestTest{
 		{
-			Name: "record-special-events-request",
+			Name: "record-special-events",
 			Args: []Arg{
 				{
 					Name:  "controller",
