@@ -1,22 +1,15 @@
 package api
 
-type Function struct {
-	Name        string
-	Description []string
-	Args        []Arg
-	Response    any
-}
-
-type Arg struct{}
-type List struct {
-}
+import (
+	"codeberg.org/uhppoted/uhppoted-codegen/model/api/args"
+)
 
 var FindControllers = Function{
 	Name: "find controllers",
 	Description: []string{
 		"Retrieves a list of all UHPPOTE controllers accessible via UDP broadcast on the local LAN.",
-		"The returned list contains all controllers that replied within the timeout and may be empty.",
+		"The returned list contains all controllers that replied within the time limit and may be empty.",
 	},
-	Args:     []Arg{},
+	Args:     []args.Arg{},
 	Response: List{}, // of ControllerRecord
 }
