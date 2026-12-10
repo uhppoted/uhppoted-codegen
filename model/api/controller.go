@@ -20,6 +20,8 @@ type String struct{}
 type DateOnly struct{}
 type Value any
 
+var ControllerRecordList = []Record{}
+
 var ControllerRecord = Record{
 	Name: "controller record",
 

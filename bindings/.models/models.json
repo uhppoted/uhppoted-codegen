@@ -3373,6 +3373,119 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "get-time-profile-not-found",
+            "args": [
+              {
+                "name": "controller",
+                "type": "uint32",
+                "value": 405419896
+              },
+              {
+                "name": "profile",
+                "type": "uint8",
+                "value": 99
+              }
+            ],
+            "request": "F5gAAHg3KhhjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+            "replies": [
+              {
+                "message": "F5gAAHg3KhgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                "response": [
+                  {
+                    "name": "controller",
+                    "type": "uint32",
+                    "value": 405419896
+                  },
+                  {
+                    "name": "profile",
+                    "type": "uint8",
+                    "value": 0
+                  },
+                  {
+                    "name": "start date",
+                    "type": "optional date",
+                    "value": "0001-01-01"
+                  },
+                  {
+                    "name": "end date",
+                    "type": "optional date",
+                    "value": "0001-01-01"
+                  },
+                  {
+                    "name": "monday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "tuesday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "wednesday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "thursday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "friday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "saturday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "sunday",
+                    "type": "bool",
+                    "value": false
+                  },
+                  {
+                    "name": "segment 1 start",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "segment 1 end",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "segment 2 start",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "segment 2 end",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "segment 3 start",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "segment 3 end",
+                    "type": "HHmm",
+                    "value": "00:00"
+                  },
+                  {
+                    "name": "linked profile",
+                    "type": "uint8",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
           }
         ]
       },

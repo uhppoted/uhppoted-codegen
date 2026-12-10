@@ -11,5 +11,5 @@ var FindControllers = Function{
 		"The returned list contains all controllers that replied within the time limit and may be empty.",
 	},
 	Args:     []args.Arg{},
-	Response: List{}, // of ControllerRecord
+	Response: "ControllerRecordList",
 }

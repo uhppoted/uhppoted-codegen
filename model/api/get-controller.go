@@ -7,10 +7,10 @@ import (
 var GetController = Function{
 	Name: "get controller",
 	Description: []string{
-		"Retrieves the controller information for a single UHPPOTE controller..",
+		"Retrieves the controller information for a single UHPPOTE controller.",
 	},
 	Args: []args.Arg{
 		args.Controller,
 	},
-	Response: ControllerRecord,
+	Response: "ControllerRecord",
 }
