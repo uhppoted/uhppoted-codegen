@@ -112,7 +112,7 @@ var AddTask = Function{
 				{
 					Name:  "task",
 					Type:  "task",
-					Value: "2",
+					Value: 2,
 				},
 				{
 					Name:  "start date",
@@ -127,37 +127,37 @@ var AddTask = Function{
 				{
 					Name:  "monday",
 					Type:  "bool",
-					Value: "true",
+					Value: true,
 				},
 				{
 					Name:  "tuesday",
 					Type:  "bool",
-					Value: "true",
+					Value: true,
 				},
 				{
 					Name:  "wednesday",
 					Type:  "bool",
-					Value: "false",
+					Value: false,
 				},
 				{
 					Name:  "thursday",
 					Type:  "bool",
-					Value: "true",
+					Value: true,
 				},
 				{
 					Name:  "friday",
 					Type:  "bool",
-					Value: "false",
+					Value: false,
 				},
 				{
 					Name:  "saturday",
 					Type:  "bool",
-					Value: "true",
+					Value: true,
 				},
 				{
 					Name:  "sunday",
 					Type:  "bool",
-					Value: "true",
+					Value: true,
 				},
 				{
 					Name:  "start time",
@@ -167,12 +167,12 @@ var AddTask = Function{
 				{
 					Name:  "door",
 					Type:  "uint8",
-					Value: "3",
+					Value: 3,
 				},
 				{
 					Name:  "more cards",
 					Type:  "uint8",
-					Value: "7",
+					Value: 7,
 				},
 			},
 			Request: []byte{

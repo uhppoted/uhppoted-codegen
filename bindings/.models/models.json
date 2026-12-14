@@ -4100,7 +4100,7 @@
               {
                 "name": "task",
                 "type": "task",
-                "value": "2"
+                "value": 2
               },
               {
                 "name": "start date",
@@ -4115,37 +4115,37 @@
               {
                 "name": "monday",
                 "type": "bool",
-                "value": "true"
+                "value": true
               },
               {
                 "name": "tuesday",
                 "type": "bool",
-                "value": "true"
+                "value": true
               },
               {
                 "name": "wednesday",
                 "type": "bool",
-                "value": "false"
+                "value": false
               },
               {
                 "name": "thursday",
                 "type": "bool",
-                "value": "true"
+                "value": true
               },
               {
                 "name": "friday",
                 "type": "bool",
-                "value": "false"
+                "value": false
               },
               {
                 "name": "saturday",
                 "type": "bool",
-                "value": "true"
+                "value": true
               },
               {
                 "name": "sunday",
                 "type": "bool",
-                "value": "true"
+                "value": true
               },
               {
                 "name": "start time",
@@ -4155,12 +4155,12 @@
               {
                 "name": "door",
                 "type": "uint8",
-                "value": "3"
+                "value": 3
               },
               {
                 "name": "more cards",
                 "type": "uint8",
-                "value": "7"
+                "value": 7
               }
             ],
             "request": "F6gAAHg3KhggJQEBICUSMQEBAAEAAQEIRQMCBwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
