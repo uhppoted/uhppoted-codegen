@@ -29,3 +29,21 @@ var Gateway = Arg{
 	Type:        "IPv4Addr",
 	Description: "network gateway IPv4 address",
 }
+
+var DateTime = Arg{
+	Name:        "datetime",
+	Type:        "datetime",
+	Description: "date/time (yyyy-mm-dd HH:MM)",
+}
+
+var ListenerAddrPort = Arg{
+	Name:        "listener",
+	Type:        "IPv4AddrPort",
+	Description: "event listener IPv4 address:port",
+}
+
+var Interval = Arg{
+	Name:        "interval",
+	Type:        "uint8",
+	Description: "auto-send interval (seconds)",
+}
