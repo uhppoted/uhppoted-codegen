@@ -45,5 +45,29 @@ var ListenerAddrPort = Arg{
 var Interval = Arg{
 	Name:        "interval",
 	Type:        "uint8",
-	Description: "auto-send interval (seconds)",
+	Description: "auto-send interval (seconds, 0 for no auto-send)",
+}
+
+var Door = Arg{
+	Name:        "door",
+	Type:        "uint8",
+	Description: "door ID [1..4]",
+}
+
+var Mode = Arg{
+	Name:        "mode",
+	Type:        "DoorControlMode",
+	Description: "door control mode (controlled, normally open or normally closed)",
+}
+
+var Delay = Arg{
+	Name:        "delay",
+	Type:        "uint8",
+	Description: "door open delay (seconds)",
+}
+
+var Passcodes = Arg{
+	Name:        "passcodes",
+	Type:        "[]uint32",
+	Description: "list of passcodes, where a valid passcode is [0..999999].",
 }
