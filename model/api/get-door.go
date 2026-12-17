@@ -2,6 +2,7 @@ package api
 
 import (
 	"codeberg.org/uhppoted/uhppoted-codegen/model/api/args"
+	"codeberg.org/uhppoted/uhppoted-codegen/model/api/errors"
 )
 
 var GetDoor = Function{
@@ -14,4 +15,8 @@ var GetDoor = Function{
 		args.Door,
 	},
 	Response: "{mode, delay}",
+	Errors: []errors.Error{
+		errors.Timeout,
+		errors.InvalidResponse,
+	},
 }

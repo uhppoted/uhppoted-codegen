@@ -2,6 +2,7 @@ package api
 
 import (
 	"codeberg.org/uhppoted/uhppoted-codegen/model/api/args"
+	"codeberg.org/uhppoted/uhppoted-codegen/model/api/errors"
 )
 
 var GetListener = Function{
@@ -13,4 +14,8 @@ var GetListener = Function{
 		args.Controller,
 	},
 	Response: "(IPv4AddrPort, interval)",
+	Errors: []errors.Error{
+		errors.Timeout,
+		errors.InvalidResponse,
+	},
 }

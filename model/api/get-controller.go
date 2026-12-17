@@ -2,6 +2,7 @@ package api
 
 import (
 	"codeberg.org/uhppoted/uhppoted-codegen/model/api/args"
+	"codeberg.org/uhppoted/uhppoted-codegen/model/api/errors"
 )
 
 var GetController = Function{
@@ -13,4 +14,8 @@ var GetController = Function{
 		args.Controller,
 	},
 	Response: "ControllerRecord",
+	Errors: []errors.Error{
+		errors.Timeout,
+		errors.InvalidResponse,
+	},
 }

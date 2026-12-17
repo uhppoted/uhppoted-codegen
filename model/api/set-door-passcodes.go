@@ -2,6 +2,7 @@ package api
 
 import (
 	"codeberg.org/uhppoted/uhppoted-codegen/model/api/args"
+	"codeberg.org/uhppoted/uhppoted-codegen/model/api/errors"
 )
 
 var SetDoorPasscodes = Function{
@@ -16,4 +17,8 @@ var SetDoorPasscodes = Function{
 		args.Passcodes,
 	},
 	Response: "bool",
+	Errors: []errors.Error{
+		errors.Timeout,
+		errors.InvalidResponse,
+	},
 }

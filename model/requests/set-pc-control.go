@@ -24,7 +24,7 @@ var SetPCControlRequest = Request{
 
 	Tests: []RequestTest{
 		{
-			Name: "set-pc-control-request",
+			Name: "set-pc-control",
 			Args: []Arg{
 				{
 					Name:  "controller",
