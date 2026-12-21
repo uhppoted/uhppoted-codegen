@@ -12,4 +12,3 @@ type Function struct {
 	Response    any
 	Errors      []errors.Error
 }
-

@@ -19,7 +19,7 @@ var SetInterlockRequest = Request{
 
 	Tests: []RequestTest{
 		{
-			Name: "set-interlock-request",
+			Name: "set-interlock",
 			Args: []Arg{
 				{
 					Name:  "controller",
