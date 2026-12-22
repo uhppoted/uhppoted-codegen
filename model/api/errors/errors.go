@@ -19,3 +19,13 @@ var InvalidDoorControlMode = Error{
 	Name:        "invalid door control mode",
 	Description: "set-door allows only controlled, normally open or normally closed",
 }
+
+var CardNotFound = Error{
+	Name:        "card not found",
+	Description: "no card record for the card number/index",
+}
+
+var CardDeleted = Error{
+	Name:        "card deleted",
+	Description: "card record at the index has been deleted",
+}

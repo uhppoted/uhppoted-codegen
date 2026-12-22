@@ -71,3 +71,21 @@ var Passcodes = Arg{
 	Type:        "[]uint32",
 	Description: "list of passcodes, where a valid passcode is [0..999999].",
 }
+
+var Card = Arg{
+	Name:        "card",
+	Type:        "CardRecord",
+	Description: "card start/end dates, access permissions, PIN and first-card privileges.",
+}
+
+var CardNumber = Arg{
+	Name:        "card number",
+	Type:        "uint32",
+	Description: "card number.",
+}
+
+var CardIndex = Arg{
+	Name:        "card index",
+	Type:        "uint32",
+	Description: "index of card record.",
+}
