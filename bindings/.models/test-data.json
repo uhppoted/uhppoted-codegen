@@ -1718,7 +1718,7 @@
       {
         "name": "get antipassback",
         "request": {
-          "name": "get antipassback request",
+          "name": "get anti-passback request",
           "values": [
             {
               "name": "controller",

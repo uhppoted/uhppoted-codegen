@@ -16,7 +16,7 @@ var SetDoor = Function{
 		args.Mode,
 		args.Delay,
 	},
-	Response: "{mode, delay}",
+	Response: "DoorRecord",
 	Errors: []errors.Error{
 		errors.Timeout,
 		errors.InvalidResponse,

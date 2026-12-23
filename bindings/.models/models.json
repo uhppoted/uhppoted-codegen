@@ -4842,7 +4842,7 @@
           }
         ],
         "request": {
-          "name": "get antipassback request",
+          "name": "get anti-passback request",
           "msgtype": 134,
           "fields": [
             {
@@ -6090,7 +6090,7 @@
         ]
       },
       {
-        "name": "get antipassback request",
+        "name": "get anti-passback request",
         "msgtype": 134,
         "fields": [
           {

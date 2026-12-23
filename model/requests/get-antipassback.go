@@ -1,7 +1,7 @@
 package requests
 
 var GetAntiPassbackRequest = Request{
-	Name:    "get antipassback request",
+	Name:    "get anti-passback request",
 	MsgType: 0x86,
 	Fields: []Field{
 		{

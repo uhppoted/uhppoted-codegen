@@ -14,7 +14,7 @@ var GetDoor = Function{
 		args.Controller,
 		args.Door,
 	},
-	Response: "{mode, delay}",
+	Response: "DoorRecord",
 	Errors: []errors.Error{
 		errors.Timeout,
 		errors.InvalidResponse,

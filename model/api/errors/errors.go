@@ -29,3 +29,13 @@ var CardDeleted = Error{
 	Name:        "card deleted",
 	Description: "card record at the index has been deleted",
 }
+
+var EventNotFound = Error{
+	Name:        "event not found",
+	Description: "no event record exists for the index",
+}
+
+var EventOverwritten = Error{
+	Name:        "event overwritten",
+	Description: "the event record at the index has been overwritten by a later event",
+}

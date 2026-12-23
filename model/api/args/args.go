@@ -69,23 +69,35 @@ var Delay = Arg{
 var Passcodes = Arg{
 	Name:        "passcodes",
 	Type:        "[]uint32",
-	Description: "list of passcodes, where a valid passcode is [0..999999].",
+	Description: "list of passcodes, where a valid passcode is [0..999999]",
 }
 
 var Card = Arg{
 	Name:        "card",
 	Type:        "CardRecord",
-	Description: "card start/end dates, access permissions, PIN and first-card privileges.",
+	Description: "card start/end dates, access permissions, PIN and first-card privileges",
 }
 
 var CardNumber = Arg{
 	Name:        "card number",
 	Type:        "uint32",
-	Description: "card number.",
+	Description: "card number",
 }
 
 var CardIndex = Arg{
 	Name:        "card index",
 	Type:        "uint32",
-	Description: "index of card record.",
+	Description: "index of card record",
+}
+
+var EventIndex = Arg{
+	Name:        "event index",
+	Type:        "uint32",
+	Description: "index of event",
+}
+
+var EnableSpecialEvents = Arg{
+	Name:        "enable",
+	Type:        "bool",
+	Description: "enables/disables logging of additional events",
 }
