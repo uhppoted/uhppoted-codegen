@@ -101,3 +101,15 @@ var EnableSpecialEvents = Arg{
 	Type:        "bool",
 	Description: "enables/disables logging of additional events",
 }
+
+var ProfileID = Arg{
+	Name:        "time profile ID [2..254]",
+	Type:        "uint8",
+	Description: "ID of time profile [2..254] (0 is reserved for 'no access', 1 is reserved for '24/7 access', 255 is reserved for system use)",
+}
+
+var TimeProfile = Arg{
+	Name:        "time profile",
+	Type:        "TimeProfile",
+	Description: "time profile start/end dates, weekdays and time segments",
+}

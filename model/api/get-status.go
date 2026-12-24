@@ -8,7 +8,7 @@ import (
 var GetStatus = Function{
 	Name: "get status",
 	Description: []string{
-		"Retrieves the current controller state for a single UHPPOTE controller.",
+		"Retrieves the current controller state and most recent event (if any) from a controller.",
 	},
 	Args: []args.Arg{
 		args.Controller,

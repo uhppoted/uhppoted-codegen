@@ -39,3 +39,8 @@ var EventOverwritten = Error{
 	Name:        "event overwritten",
 	Description: "the event record at the index has been overwritten by a later event",
 }
+
+var TimeProfileNotFound = Error{
+	Name:        "time profile not found",
+	Description: "no time profile exists for the ID",
+}

@@ -26,7 +26,8 @@ type MACAddr struct{}
 type String struct{}
 type DateOnly struct{}
 type DateTime struct{}
-type Doors struct{}
+type HHmm struct{}
+type ListOfDoors struct{}
 type Alarms struct{}
 type OptionalEvent struct{}
 type Permissions struct{}
@@ -35,6 +36,9 @@ type EventType struct{}
 type EventReason struct{}
 type Direction struct{}
 type DoorControlMode struct{}
+type BitSet struct{}
+type Weekdays struct{}
+type TimeSegments struct{}
 
 type Value any
 
@@ -70,7 +74,11 @@ func (v DateTime) String() string {
 	return "datetime"
 }
 
-func (v Doors) String() string {
+func (v HHmm) String() string {
+	return "HHmm"
+}
+
+func (v ListOfDoors) String() string {
 	return "doors"
 }
 
@@ -104,4 +112,16 @@ func (v Direction) String() string {
 
 func (v DoorControlMode) String() string {
 	return "mode"
+}
+
+func (v BitSet) String() string {
+	return "bitset"
+}
+
+func (v Weekdays) String() string {
+	return "weekdays"
+}
+
+func (v TimeSegments) String() string {
+	return "segments"
 }

@@ -21,7 +21,7 @@ var StatusRecord = Record{
 		},
 		{
 			Name:        "doors",
-			Type:        Doors{},
+			Type:        ListOfDoors{},
 			Description: "door states (open/closed, locked/unlocked, button pressed)",
 		},
 		{
@@ -33,6 +33,50 @@ var StatusRecord = Record{
 			Name:        "event",
 			Type:        OptionalEvent{},
 			Description: "most recent event (if any)",
+		},
+	},
+}
+
+var DoorState = Record{
+	Name: "door state",
+
+	Fields: []Field{
+		{
+			Name:        "open",
+			Type:        Bool{},
+			Description: "true if the door is open",
+		},
+		{
+			Name:        "unlocked",
+			Type:        Bool{},
+			Description: "true if the door is unlocked",
+		},
+		{
+			Name:        "button",
+			Type:        Bool{},
+			Description: "true if the pushbutton for the door is pressed",
+		},
+	},
+}
+
+var AlarmsRecord = Record{
+	Name: "alarms",
+
+	Fields: []Field{
+		{
+			Name:        "flags",
+			Type:        BitSet{},
+			Description: "bitset of active alarms",
+		},
+		{
+			Name:        "fire",
+			Type:        Bool{},
+			Description: "true if the fire alarm is active",
+		},
+		{
+			Name:        "lock forced",
+			Type:        Bool{},
+			Description: "true if a door lock has been forced",
 		},
 	},
 }

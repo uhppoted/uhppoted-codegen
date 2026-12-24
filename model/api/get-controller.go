@@ -8,7 +8,7 @@ import (
 var GetController = Function{
 	Name: "get controller",
 	Description: []string{
-		"Retrieves the controller information for a single UHPPOTE controller.",
+		"Retrieves the controller network configuration and firmware version for a controller.",
 	},
 	Args: []args.Arg{
 		args.Controller,

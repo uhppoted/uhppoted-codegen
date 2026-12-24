@@ -17,7 +17,7 @@ var CardRecord = Record{
 		{
 			Name:        "end date",
 			Type:        DateOnly{},
-			Description: "date until which the card is active (inclusive)",
+			Description: "date after which the card is no longer active",
 		},
 		{
 			Name:        "permissions",
