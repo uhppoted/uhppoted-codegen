@@ -5029,12 +5029,12 @@
           },
           {
             "name": "active-mode",
-            "type": "uint8",
+            "type": "mode",
             "description": "control mode (0:normally open, 1:normally closed, 2:controlled)"
           },
           {
             "name": "inactive-mode",
-            "type": "uint8",
+            "type": "mode",
             "description": "control mode (0:normally open, 1:normally closed, 2:controlled, 3:first-card only)"
           },
           {
@@ -5100,12 +5100,12 @@
             },
             {
               "name": "active-mode",
-              "type": "uint8",
+              "type": "mode",
               "offset": 11
             },
             {
               "name": "inactive-mode",
-              "type": "uint8",
+              "type": "mode",
               "offset": 14
             },
             {
@@ -5191,13 +5191,13 @@
               },
               {
                 "name": "active-mode",
-                "type": "uint8",
-                "value": 1
+                "type": "mode",
+                "value": 0
               },
               {
                 "name": "inactive-mode",
-                "type": "uint8",
-                "value": 2
+                "type": "mode",
+                "value": 3
               },
               {
                 "name": "monday",
@@ -5235,7 +5235,7 @@
                 "value": true
               }
             ],
-            "request": "F6oAAHg3KhgDCDABF0UCAQEAAQABAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+            "request": "F6oAAHg3KhgDCDAAF0UDAQEAAQABAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
             "replies": [
               {
                 "message": "F6oAAHg3KhgBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
@@ -6145,12 +6145,12 @@
           },
           {
             "name": "active-mode",
-            "type": "uint8",
+            "type": "mode",
             "offset": 11
           },
           {
             "name": "inactive-mode",
-            "type": "uint8",
+            "type": "mode",
             "offset": 14
           },
           {

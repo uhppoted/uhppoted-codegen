@@ -846,13 +846,14 @@ pub const Socket = struct {
     /// multiple bindings of the same socket to the same address
     /// on UDP sockets and allows quicker re-binding of TCP sockets.
     pub fn enablePortReuse(self: Self, enabled: bool) !void {
-        var opt: c_int = if (enabled) 1 else 0;
-        try std.posix.setsockopt(
-            self.internal,
-            std.posix.SOL.SOCKET,
-            std.posix.SO.REUSEADDR,
-            std.mem.asBytes(&opt),
-        );
+        // NTS: REMOVED - see https://codeberg.org/uhppoted/uhppoted-core/issues/1
+        // var opt: c_int = if (enabled) 1 else 0;
+        // try std.posix.setsockopt(
+        //     self.internal,
+        //     std.posix.SOL.SOCKET,
+        //     std.posix.SO.REUSEADDR,
+        //     std.mem.asBytes(&opt),
+        // );
     }
 
     /// Retrieves the end point to which the socket is bound.

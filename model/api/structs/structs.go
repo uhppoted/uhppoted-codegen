@@ -39,6 +39,7 @@ type DoorControlMode struct{}
 type BitSet struct{}
 type Weekdays struct{}
 type TimeSegments struct{}
+type TaskType struct{}
 
 type Value any
 
@@ -124,4 +125,8 @@ func (v Weekdays) String() string {
 
 func (v TimeSegments) String() string {
 	return "segments"
+}
+
+func (v TaskType) String() string {
+	return "task type"
 }

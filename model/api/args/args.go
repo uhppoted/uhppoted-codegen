@@ -113,3 +113,9 @@ var TimeProfile = Arg{
 	Type:        "TimeProfile",
 	Description: "time profile start/end dates, weekdays and time segments",
 }
+
+var Task = Arg{
+	Name:        "task",
+	Type:        "Task",
+	Description: "scheduled task type, door, start/end dates, weekdays and scheduled time",
+}
