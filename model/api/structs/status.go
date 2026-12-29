@@ -37,8 +37,8 @@ var StatusRecord = Record{
 	},
 }
 
-var DoorState = Record{
-	Name: "door state",
+var Door = Record{
+	Name: "door",
 
 	Fields: []Field{
 		{

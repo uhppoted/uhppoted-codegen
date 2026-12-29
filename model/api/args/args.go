@@ -119,3 +119,21 @@ var Task = Arg{
 	Type:        "Task",
 	Description: "scheduled task type, door, start/end dates, weekdays and scheduled time",
 }
+
+var Keypads = Arg{
+	Name:        "keypads",
+	Type:        "Keypads",
+	Description: "list of doors [1..4] for which keypads should be activated. Any keypads not listed are deactivated.",
+}
+
+var Interlock = Arg{
+	Name:        "interlock",
+	Type:        "Interlock",
+	Description: "interlock mode (no interlock, doors 1&2, doors 3&4, doors 1&2 and doors 3&4, doors 1&2&3 or doors 1&2&3&4).",
+}
+
+var RemoteAccess = Arg{
+	Name:        "interlock",
+	Type:        "bool",
+	Description: "enables/disables remote access control.",
+}
