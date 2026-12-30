@@ -8,7 +8,7 @@ import (
 var SetInterlock = Function{
 	Name: "set interlock",
 	Description: []string{
-		"Configures the controller door interlock mode.",
+		"Configures a controller door interlock mode.",
 	},
 	Args: []args.Arg{
 		args.Controller,

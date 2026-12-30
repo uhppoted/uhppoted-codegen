@@ -137,3 +137,15 @@ var RemoteAccess = Arg{
 	Type:        "bool",
 	Description: "enables/disables remote access control.",
 }
+
+var AntiPassback = Arg{
+	Name:        "antipassback",
+	Type:        "antipassback",
+	Description: "anti-passback mode (none, readers 1&2;3&4, readers (1,3)&(2,4), readers 1&(2,3), readers 1&(2,3,4).",
+}
+
+var FirstCard = Arg{
+	Name:        "firstcard",
+	Type:        "FirstCard",
+	Description: "first-card configuration for a door (start/end time, active/inactive modes and weekdays).",
+}

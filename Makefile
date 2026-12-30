@@ -12,6 +12,7 @@ ZIG    = bindings/zig
 PHP    = bindings/php
 ERLANG = bindings/erlang
 LUA    = bindings/lua
+TYPST  = bindings/typst
 QUICKSTART = bindings/quickstart
 
 GOBIN   = ./generated/go/bin/uhppoted
@@ -352,3 +353,8 @@ http: build
 
 http-test: http
 	npx mocha generated/http/test/**/*_spec.js
+
+typst: build
+	$(CMD) --models $(MODELS) --templates $(TYPST) --out generated/typst --clean
+	mkdir -p generated/typst/pdf
+	typst compile generated/typst/protocol.typ generated/typst/pdf/protocol.pdf
